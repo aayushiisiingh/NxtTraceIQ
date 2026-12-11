@@ -1,0 +1,3 @@
+release:
+  channel: preview
+  retries: 2

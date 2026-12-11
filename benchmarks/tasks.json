@@ -1,0 +1,44 @@
+[
+  {
+    "id": "payment-response",
+    "prompt": "Update the payment API response without breaking frontend checkout",
+    "budget": 350,
+    "relevant": ["payments-api:src/route.ts", "payments-api:src/contract.ts", "storefront:src/checkout.tsx"]
+  },
+  {
+    "id": "receipt-display",
+    "prompt": "Where does checkout format the receipt identifier?",
+    "budget": 350,
+    "relevant": ["storefront:src/checkout.tsx", "storefront:src/receipt.ts"]
+  },
+  {
+    "id": "release-label",
+    "prompt": "Add the channel to the release label produced by publishRelease",
+    "budget": 350,
+    "relevant": ["release-tools:src/release.ts", "release-tools:src/label.ts"]
+  },
+  {
+    "id": "catalog",
+    "prompt": "Trim the productName in catalogTitle",
+    "budget": 350,
+    "relevant": ["storefront:src/catalog.ts"]
+  },
+  {
+    "id": "shared-duplicate",
+    "prompt": "Locate the shared contractVersion declaration",
+    "budget": 350,
+    "relevant": ["payments-api:src/common.ts", "storefront:src/common.ts"]
+  },
+  {
+    "id": "tight-budget",
+    "prompt": "Update the payment response for frontend checkout",
+    "budget": 50,
+    "relevant": ["payments-api:src/route.ts", "payments-api:src/contract.ts", "storefront:src/checkout.tsx"]
+  },
+  {
+    "id": "unseen-vocabulary",
+    "prompt": "Reconcile the settlement ledger",
+    "budget": 350,
+    "relevant": ["payments-api:src/route.ts"]
+  }
+]
