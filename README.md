@@ -162,5 +162,3 @@ The client and server share one npm workspace and lockfile. The API separates ro
 - [Progress and roadmap](docs/PROGRESS.md)
 - [Code0 integration points and evidence template](docs/CODE0-USAGE.md)
 - [Code0 feedback template](docs/CODE0-FEEDBACK.md)
-# NxtTraceIQ
-# NxtTraceIQ
