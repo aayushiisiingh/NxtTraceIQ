@@ -2,6 +2,8 @@
 
 **Understand. Optimize. Verify.**
 
+[Open the live NxtTraceIQ demo](https://nxttraceiq.onrender.com/)
+
 NxtTraceIQ is a MERN project for selecting relevant code context and checking API changes against test evidence. The application includes a landing page with live system status, account registration and sign-in, guided project setup, project management with developer and reviewer access, repository indexing, a Context Lab with source-attributed token-budgeted exports, API change verification with dependency impact and regression evidence, plus a unified engineering overview, activity timeline and human reviews.
 
 ## Features
